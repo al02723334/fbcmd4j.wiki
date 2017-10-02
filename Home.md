@@ -1,1 +1,1 @@
-Welcome to the fbcmd4j wiki!
+Gracias por visitar la wiki del proyecto, a continuacion puede acceder a las secciones desde el menu lateral.
